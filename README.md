@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Ley 👋
 
-<!--
-**Srtvanes/Srtvanes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**People & Talent leader** with 10+ years working with US companies, fully remote, based wherever I land in Latin America.
 
-Here are some ideas to get you started:
+#### What I do
+- 🌎 Hiring and talent acquisition for remote and distributed teams
+- 📑 Employer of Record (EOR) operations and Colombian labor law compliance
+- ⚙️ HR processes, payroll and people operations for small, fast-moving companies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I'm building
+- ✍️ **leynomad**: CV and interview coaching for a global audience, at [leynomad.com](https://leynomad.com)
+- 🤖 Small AI-agent workflows that take repetitive admin off my plate
+- 🛠️ Side projects in Python and TypeScript, mostly private for now
+
+#### Find me
+- 🔗 [LinkedIn](https://www.linkedin.com/in/srtvanes/)
+- 🌐 [leynomad.com](https://leynomad.com)
+
+Open to **100% remote** roles at startups.
